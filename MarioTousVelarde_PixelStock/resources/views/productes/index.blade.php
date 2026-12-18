@@ -22,7 +22,7 @@
             </tr>
         @empty
             <tr>
-                <td colspan="4" class="text-muted">No hi ha cap empleat.</td>
+                <td colspan="4" class="text-muted">No hi ha cap producte.</td>
             </tr>
         @endforelse
         </tbody>
