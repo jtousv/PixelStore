@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 
+use App\Models\Empleat;
 use App\Models\Categoria;
 use App\Models\Producte;
 use App\Models\User;
@@ -15,7 +16,15 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         // Usuaris: migrate:fresh els esborra, per això es tornen a crear aquí. Contrasenya de tots: password
-        $admin = User::create(['name' => 'Admin', 'email' => 'admin@pixelstock.test', 'password' => 'admin123']);
+        $admin = User::create(['name' => 'Admin', 'email' => 'admin@pixelstock.test', 'password' => 'super3']);
+
+        //empleats
+
+         Empleat::create(['nom' => 'Marta Soler', 'email' => 'marta@pixel.cat', 'departament' => 'VENDES', 'sou' => 1850]);
+         Empleat::create(['nom' => 'Pau Ribas', 'email' => 'pau@pixel.cat', 'departament' => 'VENDES', 'sou' => 1820.50]);
+         Empleat::create(['nom' => 'Jordi Vila', 'email' => 'jordi@pixel.cat', 'departament' => 'MAGATZEM', 'sou' => 1700, 'telefon' => '600111222']);
+
+
 
         // Categories
         Categoria::create(['nom' => 'Jocs']);

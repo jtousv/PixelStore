@@ -18,6 +18,7 @@ class ProducteController extends Controller
     {
         $productes = Producte::where('plataforma', $plataforma)->orderBy('nom')->get();
 
+
         return view('productes.plataforma', compact('productes', 'plataforma'));
     }
 }

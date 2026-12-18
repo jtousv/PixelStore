@@ -9,6 +9,7 @@
             <th>Sku</th>
             <th>Nom</th>
             <th>Plataforma</th>
+            <th>Categoria</th>
             <th class="text-end">Preu</th>
         </tr>
         </thead>
@@ -18,6 +19,7 @@
                 <td>{{ $producte->sku }}</td>
                 <td>{{ $producte->nom }}</td>
                 <td>{{ $producte->plataforma }}</td>
+                <td>{{ $producte->categoria->nom ?? '—' }}</td>
                 <td class="text-end">{{ number_format($producte->preu_venda, 2, ',', '.') }} €</td>
             </tr>
         @empty
