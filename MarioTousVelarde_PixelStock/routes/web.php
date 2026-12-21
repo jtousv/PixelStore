@@ -7,16 +7,13 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\EmpleatController;
 
 Route::get('/', function () {
-    return view('welcome');
+    //return view('welcome');
+    return redirect()->route('home');
 });
 
 Route::get('/hola', function () {
     return 'Hola, MarioTousVelarde_PixelStock!';
 });
-
-Auth::routes();
-
-Route::get('/home', [App\Http\Controllers\HomeController::class, 'index'])->name('home');
 
 Auth::routes();
 

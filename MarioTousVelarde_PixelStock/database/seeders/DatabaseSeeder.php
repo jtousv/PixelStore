@@ -16,7 +16,7 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         // Usuaris: migrate:fresh els esborra, per això es tornen a crear aquí. Contrasenya de tots: password
-        $admin = User::create(['name' => 'Admin', 'email' => 'admin@pixelstock.test', 'password' => 'super3']);
+        $admin = User::create(['name' => 'Madmin', 'email' => 'admin@pixelstock.test', 'password' => 'super3']);
 
         //empleats
 

@@ -15,6 +15,8 @@ class ProducteController extends Controller
 
         return view('productes.index', compact('productes'));
     }
+
+    //Lo importante es que Laravel realiza esta comprobación antes de entrar en el metodo del controlador. Por eso no necesitas escribir ningún if.
     public function perPlataforma(Plataforma $plataforma)
     {
         $productes = Producte::where('plataforma', $plataforma)->orderBy('nom')->get();
