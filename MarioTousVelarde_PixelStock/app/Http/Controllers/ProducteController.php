@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Enums\Plataforma;
+use App\Models\Categoria;
 use App\Models\Producte;
 use Illuminate\Http\Request;
 
@@ -20,5 +21,12 @@ class ProducteController extends Controller
 
 
         return view('productes.plataforma', compact('productes', 'plataforma'));
+    }
+    public function perCategoria(Categoria $categoria)
+    {
+        $productes = Producte::where('categoria_id', $categoria->id)->orderBy('id')->get();
+
+
+        return view('productes.categoria', compact('productes', 'categoria'));
     }
 }

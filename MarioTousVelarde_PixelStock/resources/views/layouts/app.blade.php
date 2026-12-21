@@ -25,6 +25,7 @@
                 @if (Route::has('empleats.index'))
                     <li class="nav-item"><a class="nav-link" href="{{ route('empleats.index') }}">Empleats</a></li>
                 @endif
+                    @auth
 
                 @if (Route::has('productes.index'))
                     <li class="nav-item"><a class="nav-link" href="{{ route('productes.index') }}">Productes</a></li>
@@ -33,6 +34,7 @@
                     @if (Route::has('categories.index'))
                         <li class="nav-item"><a class="nav-link" href="{{ route('categories.index') }}">Categories</a></li>
                     @endif
+                    @endauth
             </ul>
 
             {{-- LOGIN / USUARI (igual que el layout de laravel/ui) --}}

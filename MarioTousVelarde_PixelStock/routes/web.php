@@ -26,6 +26,12 @@ Route::get('/empleats', [EmpleatController::class, 'index'])->name('empleats.ind
 
 Route::get('/empleats/departament/{departament}', [EmpleatController::class, 'perDepartament'])
     ->name('empleats.departament');
+
+
+//--------------------AUTH:middleware----------------------
+
+Route::middleware('auth')->group(function () {
+
 //Productes
 
 Route::get('/productes', [ProducteController::class, 'index'])->name('productes.index');
@@ -37,3 +43,8 @@ Route::get('/productes/plataforma/{plataforma}', [ProducteController::class, 'pe
 
 Route::get('/categories', [CategoriaController::class, 'index'])->name('categories.index');
 
+    Route::get('/productes/categoria/{categoria}', [ProducteController::class, 'perCategoria'])
+        ->name('productes.categoria');
+
+});
+//------------------FI-------ATHUN-------------------------------------
