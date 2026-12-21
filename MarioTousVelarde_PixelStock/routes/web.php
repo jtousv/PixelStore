@@ -33,7 +33,7 @@ Route::get('/productes', [ProducteController::class, 'index'])->name('productes.
 Route::get('/productes/plataforma/{plataforma}', [ProducteController::class, 'perPlataforma'])
     ->name('productes.plataforma');
 
-//Categories S02 - catàleg nivell 2
+//Categories S02 - catàleg nivell 2 prova git
 
 Route::get('/categories', [CategoriaController::class, 'index'])->name('categories.index');
 
